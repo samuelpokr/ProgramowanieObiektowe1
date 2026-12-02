@@ -4,6 +4,7 @@ class Wielomian {
 	int stopien;
 	const char* AnalizujJednomian(const char* napis);
 	void AnalizujJednomiany(const char* napis);
+	void PokazJednomianBezZnaku(int st);
 public:
 	Wielomian(const char* napis);
 	~Wielomian();

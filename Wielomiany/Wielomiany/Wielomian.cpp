@@ -1,5 +1,6 @@
 #include <iostream>
 #include "Wielomian.h"
+using namespace std;
 
 char* UsunOdstepy(const char* napis) {
     char* napis2;
@@ -13,7 +14,7 @@ char* UsunOdstepy(const char* napis) {
 }
 
 int OkreslStopien(const char* napis) {
-    int maksStopien = 0;
+    int maksStopien = -1; // Przyjmujemy, ze dla wielomianu zerowego stopien wynosi -1
     int stopien = 0;
     int i = 0;
     while (napis[i]) {
@@ -75,8 +76,10 @@ void Wielomian::AnalizujJednomiany(const char* napis) {
 Wielomian::Wielomian(const char* napis) {
     char* bezOdstepow = UsunOdstepy(napis);
     stopien = OkreslStopien(bezOdstepow);
-    wspolczynnik = PrzydzielPamiec(stopien);
-    AnalizujJednomiany(bezOdstepow);
+    if (stopien >= 0) {
+        wspolczynnik = PrzydzielPamiec(stopien);
+        AnalizujJednomiany(bezOdstepow);
+    }
     delete[] bezOdstepow;
 }
 
@@ -84,6 +87,31 @@ Wielomian::~Wielomian() {
     delete[] wspolczynnik;
 }
 
+void Wielomian::PokazJednomianBezZnaku(int st) {
+    /*if (!(st > 0 && (wspolczynnik[st] == 1 || wspolczynnik[st] == -1))) {
+        if (wspolczynnik[st] > 0)
+            cout << wspolczynnik[st];
+        else
+            cout << -wspolczynnik[st];
+    }*/
+}
+
 void Wielomian::Pokaz() {
     std::cout << wspolczynnik[2] << std::endl;
+    /*if (stopien < 0)
+        cout << 0;
+    else {
+        if (wspolczynnik[stopien] < 0)
+            cout << '-';
+        PokazJednomianBezZnaku(stopien);
+        for (int i = stopien - 1; i >= 0; i--) {
+            if (wspolczynnik[i] != 0) {
+                if (wspolczynnik[i] < 0)
+                    cout << " - ";
+                else
+                    cout << " + ";
+                PokazJednomianBezZnaku(i);
+            }
+        }
+    }*/
 }
