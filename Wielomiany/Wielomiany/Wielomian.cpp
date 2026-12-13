@@ -18,6 +18,8 @@ int OkreslStopien(const char* napis) {
     int maksStopien = 0;
     int stopien = 0;
     int i = 0;
+    if (!*napis)
+        return -1;
     while (napis[i]) {
         if (napis[i] == 'x') {
             if (napis[++i] == '^') {
@@ -103,13 +105,15 @@ void Wielomian::PokazJednomianBezZnaku(int st) {
 
 void Wielomian::Pokaz() {
     //std::cout << wspolczynnik[0] << std::endl;
-    if (stopien < 0)
+    int maksStopien;
+    for (maksStopien = stopien; maksStopien >= 0 && !wspolczynnik[maksStopien]; maksStopien--);
+    if (maksStopien < 0)
         cout << 0;
     else {
-        if (wspolczynnik[stopien] < 0)
+        if (wspolczynnik[maksStopien] < 0)
             cout << '-';
-        PokazJednomianBezZnaku(stopien);
-        for (int i = stopien - 1; i >= 0; i--) {
+        PokazJednomianBezZnaku(maksStopien);
+        for (int i = maksStopien - 1; i >= 0; i--) {
             if (wspolczynnik[i] != 0) {
                 if (wspolczynnik[i] < 0)
                     cout << " - ";
