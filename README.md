@@ -5,11 +5,11 @@
  - [ ] klasa Wielomian
    - [x] analiza składni jako konstruktor
    - [ ] pozostałe konstruktory
-   - [ ] metoda Pokaz() 
+   - [x] metoda Pokaz()
  - [ ] operatory += (metoda klasy) i +
  - [ ] pozostałe operatory arytmetyczne: -= - *= * /= / %= % (różne konteksty: wielomiany i liczby)
- - [ ] dodatkowe operatory: () [] << >> 
- - [ ] podział na pliki Wielomian.h, Wielomian.cpp, testy.cpp
+ - [ ] dodatkowe operatory: () [] << >>
+ - [x] podział na pliki Wielomian.h, Wielomian.cpp, testy.cpp
 
 ## Zad 2: Dziedziczenie wielomianów
 - [ ] A. Klasa Jednomian jako potomna klasy Wielomian
