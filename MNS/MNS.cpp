@@ -13,9 +13,9 @@ float OcenaKlasyfikacji(Klasy jeden, Klasy dwa) {
 
 int main()
 {
-    KolekcjaDanych *k1 = new DaneTab("plik1.txt");
+    KolekcjaDanych *k1 = new DaneTab("iris-raw.dat");
     Klasyfikator1NS klasyfikator(k1);
-    KolekcjaDanych *k2 = new DaneTab("plik2.txt");
+    KolekcjaDanych *k2 = new DaneTab("iris-raw.dat");
     
     Klasy klasy = klasyfikator.Klasyfikuj(k2);
     float dokladnosc = OcenaKlasyfikacji(klasy, k2->Klasy());

@@ -128,18 +128,22 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="DaneTab.cpp" />
+    <ClCompile Include="Klasy.cpp" />
     <ClCompile Include="Klasyfikator.cpp" />
     <ClCompile Include="Klasyfikator1NS.cpp" />
     <ClCompile Include="KolekcjaDanych.cpp" />
     <ClCompile Include="MNS.cpp" />
     <ClCompile Include="ObiektDanych.cpp" />
+    <ClCompile Include="ObiektTab.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="DaneTab.h" />
+    <ClInclude Include="Klasy.h" />
     <ClInclude Include="Klasyfikator.h" />
     <ClInclude Include="Klasyfikator1NS.h" />
     <ClInclude Include="KolekcjaDanych.h" />
     <ClInclude Include="ObiektDanych.h" />
+    <ClInclude Include="ObiektTab.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
